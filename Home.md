@@ -1,10 +1,8 @@
-> <img align="bottom" alt="commonality commonalixy" src="https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-commonalaxy.png"> 
->
+<img align="bottom" alt="commonality commonalixy" src="https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-commonalaxy.png"> 
+
 > Welcome to the <samp>readme-inspector</samp> wiki!
-
-We treat every new **commonality** project repository as a _reference_ repository in order to improve our code; engage the open source community; and delivery better products.
-
-[`commonality`][org-url]/[`readme-inspector`][repo-url] is no different.
+>
+> We treat every new **commonality** project repository as a _reference_ repository in order to improve our code; engage the open source community; and delivery better products. [`commonality`][org-url]/[`readme-inspector`][repo-url] is no different.
 
 ## Table of contents
 

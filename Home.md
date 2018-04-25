@@ -58,7 +58,7 @@ Every repository's README.md provides real-time, core product status badges that
 
 > [![runkit-logo][runkit-img]][runkit-url]
 
-Once our Node.js-based products are available on NPM, we [link to interactive RunKit Notebooks](https://runkit.com/gregswindle/5acc09bde794d70011a136e5) so you can try before you rely.
+Once our Node.js-based products are available on NPM, we [link to interactive RunKit Notebooks ![link-external][octicon-link-external]](https://runkit.com/gregswindle/5acc09bde794d70011a136e5) so you can try before you rely.
 
 ## 2. Project dashboard
 

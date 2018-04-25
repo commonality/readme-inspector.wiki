@@ -1,13 +1,27 @@
 <img align="bottom" alt="commonality commonalixy" src="https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-commonalaxy.png"> 
 
-> Welcome to the <samp>readme-inspector</samp> wiki!
->
 > We treat every new **commonality** project repository as a _reference_ repository in order to improve our code; engage the open source community; and delivery better products. [`commonality`][org-url]/[`readme-inspector`][repo-url] is no different.
 
 ## Table of contents
 
+<!-- toc -->
+
+<!-- tocend -->
 
 ## Product status
+
+Every repository's README.md provides real-time, core product status badges that declare
+
+1. The product's FOSS license
+1. Third-party FOSS license obligation status
+1. Security vulnerability status
+1. Production and development dependency drift status
+1. Build and test status on MacOS, Ubuntu, and Windows
+1. Test coverage percentage
+1. Code quality status
+1. Maintenance status
+1. NPMS score
+1. Downloads per month
 
 # readme-inspector [![NPM version][npm-image]][npm-url] [![GitHub release][github-release-image]][github-release-url]
 
@@ -38,7 +52,20 @@
 | Pull requests and merges                | [![prs-open][octicon-git-pull-request] ![pull-requests-open][pull-requests-open-image]][pull-requests-open-url]<br>[![git-merge][octicon-git-merge] ![pull-requests-closed][pull-requests-closed-image]][pull-requests-closed-url]                                                                                                                                                                                                                                                                                                 |
 | Product releases, maintenance, and size | [![last-release-date][release-date-image]][releases-url]<br>![maintenance][maintenance-image]<br>![code-size-in-bytes][code-size-bytes-image]<br>![repository-size][repo-size-bytes-image]<br>                                                                                                                                                                                                                                                                                                                                     |
 
+## Code quality summary
 
+> Our `PULL_REQUEST_TEMPLATE.md` provides SonarCloud badges to help engineers quickly assess any major code smells or technical debt.
+
+| Measure             | Scores                                                                                                                                                                                                                                                                                                                                                                                                   |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Quality gate**    | [![Overall Quality][sonar-gate-img]][sonar-gate-url]                                                                                                                                                                                                                                                                                                                                                     |
+| **Complexity**      | [![Complexity][sonar-complexity-img]][sonar-complexity-url]<br>[![Cognitive complexity][sonar-cognitive-img]][sonar-cognitive-url]<br>[![Complexity per Class][sonar-complexity-class-img]][sonar-complexity-class-img]<br>[![Complexity per file][sonar-complexity-file-img]][sonar-complexity-file-img] <br>[![Complexity per Function][sonar-complexity-function-img]][sonar-complexity-function-url] |
+| **Duplications**    | [![Duplications][sonar-duplications-img]][sonar-duplications-url]                                                                                                                                                                                                                                                                                                                                        |
+| **Issues**          | [![Issues][sonar-issues-img]][sonar-issues-url]                                                                                                                                                                                                                                                                                                                                                          |
+| **Maintainability** | [![Code smells][sonar-code-smells-img]][sonar-code-smells-url]<br>[![Maintainability][sonar-maintainability-img]][sonar-maintainability-url]<br>[![Technical debt][sonar-tech-debt-img]][sonar-tech-debt-url]                                                                                                                                                                                            |
+| **Reliability**     | [![Reliability][sonar-reliability-img]][sonar-reliability-url]                                                                                                                                                                                                                                                                                                                                           |
+| **Security**        | [![Security][sonar-security-img]][sonar-security-url]<br>[![Vulnerabilities][sonar-vulnerabilities-img]][sonar-vulnerabilities-url]                                                                                                                                                                                                                                                                      |
+| **Test coverage**   | [![Coverage Status][sonar-coverage-img]][sonar-coverage-url]<br>[![Coveralls coverage][coveralls-img]][coveralls-url]                                                                                                                                                                                                                                                                                    |
 
 ## Status checks
 
@@ -123,6 +150,43 @@
 [repo-size-bytes-image]: https://img.shields.io/github/repo-size/commonality/readme-inspector.svg?style=flat-square
 [used-by-image]: https://img.shields.io/sourcegraph/rrc/github.com/commonality/readme-inspector.svg?style=social
 [used-by-url]: https://www.npmjs.com/browse/depended/readme-inspector
+
+<!-- sonar quality badges -->
+
+[coveralls-img]: https://coveralls.io/repos/github/commonality/readme-inspector/badge.svg
+[coveralls-url]: https://coveralls.io/github/commonality/readme-inspector
+[sonar-code-smells-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=code_smells
+[sonar-code-smells-url]: https://sonarcloud.io/component_measures/metric/code_smells/list?id=readme-inspector&metric=code_smells
+[sonar-cognitive-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=cognitive_complexity
+[sonar-cognitive-url]: https://sonarcloud.io/component_measures/metric/cognitive_complexity/list?id=readme-inspector&metric=cognitive_complexity
+[sonar-complexity-class-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=class_complexity
+[sonar-complexity-class-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=class_complexity
+[sonar-complexity-file-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=file_complexity
+[sonar-complexity-file-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=file_complexity
+[sonar-complexity-function-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=function_complexity
+[sonar-complexity-function-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=function_complexity
+[sonar-complexity-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=complexity
+[sonar-complexity-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=complexity
+[sonar-coverage-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=coverage
+[sonar-coverage-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=coverage
+[sonar-duplications-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=duplicated_lines_density
+[sonar-duplications-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=duplicated_lines_density
+[sonar-gate-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=alert_status
+[sonar-gate-url]: https://sonarcloud.io/dashboard?id=readme-inspector
+[sonar-issues-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=blocker_violations
+[sonar-issues-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=violations
+[sonar-maintainability-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=sqale_rating
+[sonar-maintainability-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=new_maintainability_rating
+[sonar-ncloc-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=ncloc
+[sonar-ncloc-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=ncloc
+[sonar-reliability-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=reliability_rating
+[sonar-reliability-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=Reliability
+[sonar-security-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=security_rating
+[sonar-security-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=vulnerabilities
+[sonar-tech-debt-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=sqale_index
+[sonar-tech-debt-url]: https://sonarcloud.io/component_measures/metric/sqale_index/list?id=readme-inspector&metric=sqale_index
+[sonar-vulnerabilities-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=vulnerabilities
+[sonar-vulnerabilities-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=vulnerabilities
 
 <!-- 🔗 octicon images 🔗 -->
 

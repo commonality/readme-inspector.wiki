@@ -48,7 +48,7 @@ Every repository's README.md provides real-time, core product status badges that
 
 ## Project dashboard
 
-> <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> Community activity and engagement, as well as project health.
+> <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> Guage community activity and engagement, as well as overall health, on our [`/docs/project/README.md`](https://github.com/commonality/readme-inspector/tree/master/docs/project/#readme) page.
 
 | Measure                                 | Status/info                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | :-------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

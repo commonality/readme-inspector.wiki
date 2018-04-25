@@ -5,7 +5,10 @@
 ## Table of contents
 
 <!-- toc -->
-
+  - [Product status](#product-status)
+  - [Project dashboard](#project-dashboard)
+  - [Code quality summary](#code-quality-summary)
+  - [Status checks](#status-checks)
 <!-- tocend -->
 
 ## Product status
@@ -23,7 +26,9 @@ Every repository's README.md provides real-time, core product status badges that
 1. NPMS score
 1. Downloads per month
 
-# readme-inspector [![NPM version][npm-image]][npm-url] [![GitHub release][github-release-image]][github-release-url]
+<h1>readme-inspector</h1> 
+
+[![NPM version][npm-image]][npm-url] [![GitHub release][github-release-image]][github-release-url]
 
 > <img align="middle" alt="markdown" height="50" width="50"  src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg"> Inspect GitHub (Enterprise) repositories for the presence and quality of READMEs.
 

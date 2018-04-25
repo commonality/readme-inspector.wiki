@@ -54,7 +54,7 @@ Every repository's README.md provides real-time, core product status badges that
 
 ## Code quality summary
 
-> Our `PULL_REQUEST_TEMPLATE.md` provides SonarCloud badges to help engineers quickly assess any major code smells or technical debt.
+> <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Our [`PULL_REQUEST_TEMPLATE.md`](https://github.com/commonality/readme-inspector/blob/master/.github/PULL_REQUEST_TEMPLATE.md) provides SonarCloud badges to help engineers quickly assess any major code smells or technical debt.
 
 | Measure             | Scores                                                                                                                                                                                                                                                                                                                                                                                                   |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -69,8 +69,11 @@ Every repository's README.md provides real-time, core product status badges that
 
 ## Status checks
 
+> <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Finally, we require multiple passing status checks with every push to a pull request.
 
-<!-- ⛔️ Please do not remove this comment or anything beneath it -->
+![status checks](img-github-status-checks.png)
+
+<!-- ⛔️ Please do not remove this comment or anything beneath it ⛔️ -->
 
 [org-url]: https://github.com/commonality
 [repo-url]: https://github.com/commonality/readme-inspector/#readme
@@ -151,7 +154,7 @@ Every repository's README.md provides real-time, core product status badges that
 [used-by-image]: https://img.shields.io/sourcegraph/rrc/github.com/commonality/readme-inspector.svg?style=social
 [used-by-url]: https://www.npmjs.com/browse/depended/readme-inspector
 
-<!-- sonar quality badges -->
+<!-- 🔗 sonar quality badges 🔗 -->
 
 [coveralls-img]: https://coveralls.io/repos/github/commonality/readme-inspector/badge.svg
 [coveralls-url]: https://coveralls.io/github/commonality/readme-inspector

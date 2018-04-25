@@ -86,11 +86,9 @@
 
 ### Author
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-  > ![author](https://img.shields.io/github/issues/detail/u/commonality/readme-inspector/1.svg?style=flat-square)
-  > ```
+  > defn-tbd
 
   _URL:_
 
@@ -106,11 +104,9 @@
 
 ### Contributor count
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![contributors](https://img.shields.io/github/contributors/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -126,11 +122,9 @@
 
 ### License
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![license](https://img.shields.io/github/license/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -146,11 +140,9 @@
 
 ### Maintenance
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![Maintenance](https://img.shields.io/maintenance/readme-inspector/2018.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -166,11 +158,9 @@
 
 ### Search hit counter
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![search hit counter](https://img.shields.io/github/search/commonality/readme-inspector/goto.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -186,11 +176,9 @@
 
 ### Used by projects count
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![Sourcegraph for Repo Reference Count](https://img.shields.io/sourcegraph/rrc/github.com/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -206,11 +194,9 @@
 
 ## Issues
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issues](https://img.shields.io/github/issues/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -226,11 +212,9 @@
 
 ### Issue age
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue age](https://img.shields.io/github/issues/detail/age/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -246,11 +230,9 @@
 
 ### Issue author
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue author](https://img.shields.io/github/issues/detail/u/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -266,11 +248,9 @@
 
 ### Closed issues
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![closed issues](https://img.shields.io/github/issues-closed/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -286,11 +266,9 @@
 
 ### Issue comments
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue comments](https://img.shields.io/github/issues/detail/comments/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -306,11 +284,9 @@
 
 ### Issue label
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue label](https://img.shields.io/github/issues/detail/label/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -326,11 +302,9 @@
 
 ### Issue last update
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue last update](https://img.shields.io/github/issues/detail/last-update/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -346,11 +320,9 @@
 
 ### Issue state
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue state](https://img.shields.io/github/issues/detail/s/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -366,11 +338,9 @@
 
 ### Issue title
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issue title](https://img.shields.io/github/issues/detail/title/commonality/readme-inspector/18.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -386,11 +356,9 @@
 
 ### "Raw" issues
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issues](https://img.shields.io/github/issues-raw/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -406,11 +374,9 @@
 
 ### Grand total closed ("raw" closed issues)
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![closed issues](https://img.shields.io/github/issues-closed-raw/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -426,11 +392,9 @@
 
 ### Issues by label
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issues by-label](https://img.shields.io/github/issues/commonality/readme-inspector/service-badge.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -446,11 +410,9 @@
 
 ### "Raw" issues by label
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![issues by-label](https://img.shields.io/github/issues-raw/commonality/readme-inspector/service-badge.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -466,11 +428,9 @@
 
 ## Pull requests
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull requests](https://img.shields.io/github/issues-pr/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -486,11 +446,9 @@
 
 ### Closed pull request count
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![closed pull requests](https://img.shields.io/github/issues-pr-closed/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -506,11 +464,9 @@
 
 ### Pull requests by label
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull requests by-label](https://img.shields.io/github/issues-pr-raw/commonality/readme-inspector/service-badge.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -526,11 +482,9 @@
 
 ### Pull requests by label
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull requests by-label](https://img.shields.io/github/issues-pr/commonality/readme-inspector/service-badge.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -546,11 +500,9 @@
 
 ### Grand total ("raw" pull requests)
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull requests](https://img.shields.io/github/issues-pr-raw/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -566,11 +518,9 @@
 
 ### "Raw" closed pull requests
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -586,11 +536,9 @@
 
 ### Pull request check state
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull request check state](https://img.shields.io/github/status/s/pulls/commonality/readme-inspector/19.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -606,11 +554,9 @@
 
 ### Pull request check contexts
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![pull request check contexts](https://img.shields.io/github/status/contexts/pulls/commonality/readme-inspector/19.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -628,11 +574,9 @@
 
 ### Release Date
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![Release Date](https://img.shields.io/github/release-date/SubtitleEdit/subtitleedit.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -648,11 +592,9 @@
 
 ### GitHub (Pre-)Release Date
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Cockatrice/Cockatrice.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -670,11 +612,9 @@
 
 ### Code size (bytes)
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![code size in bytes](https://img.shields.io/github/languages/code-size/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -690,11 +630,9 @@
 
 ### Commit activity the past week, 4 weeks, year
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![commit activity the past week, 4 weeks, year](https://img.shields.io/github/commit-activity/y/eslint/eslint.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -710,11 +648,9 @@
 
 ### Last commit
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![last commit](https://img.shields.io/github/last-commit/google/skia.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -730,11 +666,9 @@
 
 ### Last commit (to a topic branch)
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![last commit (branch)](https://img.shields.io/github/last-commit/google/skia/infra/config.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -750,11 +684,9 @@
 
 ### Language count
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![language count](https://img.shields.io/github/languages/count/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -770,11 +702,9 @@
 
 ### Top language
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![top language](https://img.shields.io/github/languages/top/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -790,11 +720,9 @@
 
 ### Repository size (bytes)
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![repo size in bytes](https://img.shields.io/github/repo-size/commonality/readme-inspector.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 
@@ -810,11 +738,9 @@
 
 ### File size
 
-* _Markdown:_
+* _Definition:_
 
-   > ```markdown
-   > ![file size](https://img.shields.io/github/size/webcaetano/craft/build/phaser-craft.min.js.svg?style=flat-square)
-   > ```
+  > defn-tbd
 
   _URL:_
 

@@ -1,220 +1,182 @@
-<img align="bottom" alt="commonality commonalixy" src="https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-commonalaxy.png"> 
-
-> We treat every new **commonality** project repository as a _reference_ repository in order to improve our code; engage the open source community; and delivery better products. [`commonality`][org-url]/[`readme-inspector`][repo-url] is no different.
-
 ## Table of contents
 
-<!-- toc -->
-  - [Table of contents](#table-of-contents)
-  - [1. <samp>README.md</samp>](#1-sampreadmemd-samp)
-    - [1.1. Product status](#11-product-status)
-    - [1.2. RunKit playground notebooks](#12-runkit-playground-notebooks)
-  - [2. Project dashboard](#2-project-dashboard)
-  - [3. Code quality](#3-code-quality)
-    - [3.1. Pull request quality summaries](#31-pull-request-quality-summaries)
-    - [3.2. Status checks](#32-status-checks)
+<!-- TOC -->
+
+- [Table of contents](#table-of-contents)
+- [1. Cheat-sheets](#1-cheat-sheets)
+  - [1.1. Automation cheat-sheets](#11-automation-cheat-sheets)
+  - [1.2. UX cheat-sheets](#12-ux-cheat-sheets)
+- [2. Configuration](#2-configuration)
+- [3. InnerSource resources](#3-innersource-resources)
+- [4. Metrics and analytics](#4-metrics-and-analytics)
+- [5. Security](#5-security)
+  - [5.1. Data leak prevention](#51-data-leak-prevention)
+    - [5.1.1. Manual removal](#511-manual-removal)
+    - [5.2.1. Automated removal](#521-automated-removal)
+- [6. Best practices by programming language](#6-best-practices-by-programming-language)
+  - [6.1. Node.js](#61-nodejs)
+  - [6.2. Python](#62-python)
+
+<!-- /TOC -->
+
+<!-- tocstop -->
+
 <!-- tocend -->
 
-## 1. <samp>README.md</samp>
+## 1. Cheat-sheets
 
-### 1.1. Product status
+> <img align="bottom" alt="checklist" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg"> Quick reference guides for stuff you don't want to memorize.
 
-Every repository's README.md provides real-time, core product status badges that declare
+### 1.1. Automation cheat-sheets
 
-1. The product's FOSS license
-1. Third-party FOSS license obligation status
-1. Security vulnerability status
-1. Production and development dependency drift status
-1. Build and test status on MacOS, Ubuntu, and Windows
-1. Test coverage percentage
-1. Code quality status
-1. Maintenance status
-1. NPMS score
-1. Downloads per month
+> <img align="left" alt="mark-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg"> Let automation communicate for you!
 
----
+[Automated issue and pull request generation ![External link][octicon-link-external]][supported-query-parameters-url].
 
-[![NPM version][npm-image]][npm-url] [![GitHub release][github-release-image]][github-release-url]
+### 1.2. UX cheat-sheets
 
-> <img align="middle" alt="markdown" height="50" width="50"  src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg"> Inspect GitHub (Enterprise) repositories for the presence and quality of READMEs.
+> <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg" height="30" width="30" align="left"> Improve developer experience with icons, images, and media.
 
-[![The MIT License][license-image]][license-url]
-[![FOSSA Status][fossa-image]][fossa-url]
-[![NSP Status][nsp-image]][nsp-url]
-[![Known Vulnerabilities][vulnerabilities-image]][vulnerabilities-url]<br>
-[![Dependency Status][daviddm-image]][daviddm-url]
-[![Development Dependency Status][daviddm-dev-image]][daviddm-dev-url]<br>
-[![MacOS and Ubuntu build statuses][travis-image]][travis-url]
-[![Windows build status][appveyor-image]][appveyor-url]
-[![Coverage percentage][codacy-coverage-image]][codacy-url]
-[![Codacy code quality][codacy-image]][codacy-url]
-![Maintenance][maintenance-image]<br>
-[![NPMS score][npms-image]][npms-url]
-[![NPM downloads per month][npm-downloads-month]][npm-url]
+* [ADR status labels](ADR-status-labels)
+* [Badges cheatsheet](Badges-cheatsheet)
+* [Octicon cheatsheet](Octicon-cheatsheet)<br>
+  * [CDN ![External link][octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp;
+  * [SVG grid ![External link][octicon-link-external]](https://octicons.github.com/ "External link")
+* [Project status badges](Project-status-badges)
+* [TechRadar labels](TechRadar-labels)
 
----
+## 2. Configuration
 
-### 1.2. RunKit playground notebooks
+* [The Twelve-Factor App: Config](https://12factor.net/config)
 
-> [![runkit-logo][runkit-img]][runkit-url]
+  > ![quote][octicon-quote] Store config in the environment
+  >
+  > Wiggins, A. (2018). The Twelve-Factor App . 12factor.net. Retrieved 8 March 2018, from <https://12factor.net/config>
 
-Once our Node.js-based products are available on NPM, we [link to interactive RunKit Notebooks ![link-external][octicon-link-external]](https://runkit.com/gregswindle/5acc09bde794d70011a136e5) so you can try before you rely.
+* [`motdotla/dotenv`](https://github.com/motdotla/dotenv)
 
-## 2. Project dashboard
+  > Loads environment variables from `.env` for nodejs projects.
 
-> <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> Guage community activity and engagement, as well as overall health, on our [`/docs/project/README.md`](https://github.com/commonality/readme-inspector/tree/master/docs/project/#readme) page.
+## 3. InnerSource resources
 
-| Measure                                 | Status/info                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| :-------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Community engagement                    | [![contributor-count][contributor-count-image]][contributor-count-url]<br>[![author][author-image]][author-url]<hr>![commits-per-year][commit-activity-one-year-image]<br>[![last-commit][commit-last-image]][commit-last-url]<hr>[![NPM downloads per month][npm-downloads-month]][npm-url]<br>[![used-by][used-by-image]][used-by-url]<br>[![github-forks][github-forks-image]][github-forks-url]<br>[![github-stars][github-stars-image]][github-stars-url]<br>[![github-watchers][github-watchers-image]][github-watchers-url] |
-| Issues                                  | [![issue-opened][octicon-issue-opened] ![issues-open][issues-open-image]][issues-open-url]<br>[![megaphone][octicon-megaphone] ![breaking-change-issues-open][issues-open-breaking-change-image]][issues-open-breaking-change-url]<br>[![bell][octicon-bell] ![feature-issues-open][issues-open-feature-image]][issues-open-url]<br>[![bug][octicon-bug] ![defect-issues-open][issues-open-defect-image]][issues-open-url]<hr>[![issue-closed][octicon-issue-closed] ![issues-closed][issues-closed-image]][issues-closed-url]     |
-| Pull requests and merges                | [![prs-open][octicon-git-pull-request] ![pull-requests-open][pull-requests-open-image]][pull-requests-open-url]<br>[![git-merge][octicon-git-merge] ![pull-requests-closed][pull-requests-closed-image]][pull-requests-closed-url]                                                                                                                                                                                                                                                                                                 |
-| Product releases, maintenance, and size | [![last-release-date][release-date-image]][releases-url]<br>![maintenance][maintenance-image]<br>![code-size-in-bytes][code-size-bytes-image]<br>![repository-size][repo-size-bytes-image]<br>                                                                                                                                                                                                                                                                                                                                     |
+> <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow your community, from handbooks to how-to guides.
 
-## 3. Code quality
+Visit Mozilla Science Lab's "['Working Open' Project Guide" ![External link][octicon-link-external]][mozilla-working-open-url] page for structured exercises to help you create build docs and tools that support:
 
-### 3.1. Pull request quality summaries
+* [Why Open? ![External link][octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.1-whyopen.html)
+  * [Working Open Basics ![External link][octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.2-working_open.html)
+  * [Open at Mozilla ![External link][octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.4-openatmozilla.html)
+* [Project Setup ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/02-setup.html)
+  * [Lowering Barriers ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/02.1-newcomers.html)
+  * [Roadmapping ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/02.2-roadmap.html)
+  * [Legal ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/02.3-legal.html)
+  * [Project Checklist ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/02.4-checklist.html)
+* [Working with Contributors ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/03-contributors.html)
+  * [Mechanics of Contributing ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/03.1-mechanics.html)
+  * [Engaging Contributors ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/03.2-engaging.html)
+  * [Developing Leaders ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/03.3-leaders.html)
+* [Getting Unstuck ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/04-getting_unstuck.html)
+  * [Where to Get Help ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/04.1-get_help.html)
+  * [Toxic Members ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/04.2-toxic_members.html)
+* [Maintaining Momentum ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/05-momentum.html)
+  * [Events ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/05.1-events.html)
+  * [Project Management ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/05.2-project_management.html)
+* [Further Reading ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/06-reading.html)
+* [Edit this Book ![External link][octicon-link-external]](http://mozillascience.github.io/leadership-training/CONTRIBUTING.html)
 
-> <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Our [`PULL_REQUEST_TEMPLATE.md`](https://github.com/commonality/readme-inspector/blob/master/.github/PULL_REQUEST_TEMPLATE.md) provides SonarCloud badges to help engineers quickly assess any major code smells or technical debt.
+## 4. Metrics and analytics
 
-| Measure             | Scores                                                                                                                                                                                                                                                                                                                                                                                                   |
-| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Quality gate**    | [![Overall Quality][sonar-gate-img]][sonar-gate-url]                                                                                                                                                                                                                                                                                                                                                     |
-| **Complexity**      | [![Complexity][sonar-complexity-img]][sonar-complexity-url]<br>[![Cognitive complexity][sonar-cognitive-img]][sonar-cognitive-url]<br>[![Complexity per Class][sonar-complexity-class-img]][sonar-complexity-class-img]<br>[![Complexity per file][sonar-complexity-file-img]][sonar-complexity-file-img] <br>[![Complexity per Function][sonar-complexity-function-img]][sonar-complexity-function-url] |
-| **Duplications**    | [![Duplications][sonar-duplications-img]][sonar-duplications-url]                                                                                                                                                                                                                                                                                                                                        |
-| **Issues**          | [![Issues][sonar-issues-img]][sonar-issues-url]                                                                                                                                                                                                                                                                                                                                                          |
-| **Maintainability** | [![Code smells][sonar-code-smells-img]][sonar-code-smells-url]<br>[![Maintainability][sonar-maintainability-img]][sonar-maintainability-url]<br>[![Technical debt][sonar-tech-debt-img]][sonar-tech-debt-url]                                                                                                                                                                                            |
-| **Reliability**     | [![Reliability][sonar-reliability-img]][sonar-reliability-url]                                                                                                                                                                                                                                                                                                                                           |
-| **Security**        | [![Security][sonar-security-img]][sonar-security-url]<br>[![Vulnerabilities][sonar-vulnerabilities-img]][sonar-vulnerabilities-url]                                                                                                                                                                                                                                                                      |
-| **Test coverage**   | [![Coverage Status][sonar-coverage-img]][sonar-coverage-url]<br>[![Coveralls coverage][coveralls-img]][coveralls-url]                                                                                                                                                                                                                                                                                    |
+> <img align="left" alt="graph" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg"> Measure individual, team, project, and organizational performance.
 
-### 3.2. Status checks
+* [CoderStats](https://github.com/coderstats/coderstats.net): View statistics for millions of GitHub users.
+* [GitLance](http://beta.gitlance.net/): GitLance analyzes the code graph to quantify your programming abilities in a customizable profile.
 
-> <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Finally, we require multiple passing status checks with every push to a pull request.
+## 5. Security
 
-![status checks](img-github-status-checks.png)
+### 5.1. Data leak prevention
 
-<!-- ⛔️ Please do not remove this comment or anything beneath it ⛔️ -->
+> <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+Data loss prevention software detects potential data breaches/data ex-filtration
+transmissions and prevents them by monitoring, detecting and blocking sensitive
+data while in-use (endpoint actions), in-motion (network traffic), and at-rest
+(data storage).
+>
+> Data loss prevention software. (2018). En.wikipedia.org. Retrieved 8 March 2018,
+> from <https://en.wikipedia.org/wiki/Data_loss_prevention_software>
 
-[org-url]: https://github.com/commonality
-[repo-url]: https://github.com/commonality/readme-inspector/#readme
-[runkit-img]: img-runkit-logo.png
-[runkit-url]: https://runkit.com/gregswindle/5acc09bde794d70011a136e5
+#### 5.1.1. Manual removal
 
-<!-- 🔗 ci services 🔗 -->
+* "[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)".
 
-[appveyor-image]: https://img.shields.io/appveyor/ci/gregswindle/readme-inspector.svg?style=flat-square&logo=appveyor&label=windows%20build
-[appveyor-url]: https://ci.appveyor.com/project/gregswindle/readme-inspector
-[codacy-coverage-image]: https://img.shields.io/codacy/coverage/21f517a2d5bf4304895f40c5cbb596c4.svg?style=flat-square
-[codacy-image]: https://img.shields.io/codacy/grade/21f517a2d5bf4304895f40c5cbb596c4.svg?style=flat-square
-[codacy-url]: https://www.codacy.com/app/greg_7/readme-inspector?utm_source=github.com&utm_medium=referral&utm_content=commonality/readme-inspector&utm_campaign=Badge_Grade
-[coveralls-image]: https://img.shields.io/coveralls/github/commonality/readme-inspector/master.svg
-[coveralls-url]: https://coveralls.io/r/commonality/readme-inspector
-[daviddm-dev-image]: https://david-dm.org/commonality/readme-inspector/dev-status.svg?theme=shields.io&style=flat-square
-[daviddm-dev-url]: https://david-dm.org/commonality/readme-inspector?type=dev
-[daviddm-image]: https://david-dm.org/commonality/readme-inspector.svg?theme=shields.io&style=flat-square
-[daviddm-url]: https://david-dm.org/commonality/readme-inspector
-[fossa-image]: https://app.fossa.io/api/projects/git%2Bgithub.com%2Fcommonality%2Freadme-inspector.svg?type=shield&style=flat-square
-[fossa-url]: https://app.fossa.io/projects/git%2Bgithub.com%2Fcommonality%2Freadme-inspector?ref=badge_shield
-[github-release-image]: https://img.shields.io/github/release/commonality/readme-inspector.svg?style=flat-square
-[github-release-url]: https://github.com/commonality/readme-inspector/releases/latest
-[license-image]: https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square
-[license-url]: http://opensource.org/licenses/MIT
-[maintenance-image]: https://img.shields.io/maintenance/readme-inspector/2018.svg?style=flat-square
-[notice-url]: https://app.fossa.io/reports/07123904-7d26-40a6-b6af-c74e82a53789
-[npm-downloads-month]: https://img.shields.io/npm/dm/readme-inspector.svg?style=social
-[npm-image]: https://img.shields.io/npm/v/readme-inspector.svg?style=flat-square
-[npm-url]: https://npmjs.org/package/readme-inspector
-[npms-image]: https://badges.npms.io/readme-inspector.svg?style=flat-square
-[npms-url]: https://npms.io/search?q=readme-inspector
-[nsp-image]: https://nodesecurity.io/orgs/commonality/projects/a2aa0184-ae94-4307-8b87-f0e12324368a/badge
-[nsp-url]: https://nodesecurity.io/orgs/commonality/projects/a2aa0184-ae94-4307-8b87-f0e12324368a
-[travis-image]: https://img.shields.io/travis/commonality/readme-inspector.svg?branch=master&style=flat-square&label=macOS%20%7C%20ubuntu%20builds&logo=travis
-[travis-url]: https://travis-ci.org/commonality/readme-inspector
-[vulnerabilities-image]: https://snyk.io/test/github/commonality/readme-inspector/badge.svg?style=flat-square&targetFile=package.json
-[vulnerabilities-url]: https://snyk.io/test/github/commonality/readme-inspector?targetFile=package.json
+  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg"> 
+  > If you commit sensitive data, such as a password or SSH key into a Git repository, you can
+  > remove it from the history. To entirely remove unwanted files from a repository's history
+  > you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
 
-<!-- 🔗 project statistics 🔗 -->
+* "[Removing files from a repository's history](https://help.github.com/articles/removing-files-from-a-repository-s-history)."
 
-[author-image]: https://img.shields.io/github/issues/detail/u/commonality/readme-inspector/1.svg?style=social
-[author-url]: https://github.com/gregswindle
-[code-size-bytes-image]: https://img.shields.io/github/languages/code-size/commonality/readme-inspector.svg?style=flat-square
-[commit-activity-one-year-image]: https://img.shields.io/github/commit-activity/y/commonality/readme-inspector.svg?style=social
-[commit-last-image]: https://img.shields.io/github/last-commit/commonality/readme-inspector.svg?style=social
-[commit-last-url]: https://github.com/commonality/readme-inspector/graphs/commit-activity
-[contributor-count-image]: https://img.shields.io/github/contributors/commonality/readme-inspector.svg?style=social
-[contributor-count-url]: https://github.com/commonality/readme-inspector/graphs/contributors
-[github-forks-image]: https://img.shields.io/github/forks/commonality/readme-inspector.svg?style=social&label=Forks
-[github-forks-url]: https://github.com/commonality/readme-inspector/network/members
-[github-stars-image]: https://img.shields.io/github/stars/commonality/readme-inspector.svg?style=social&label=Stars
-[github-stars-url]: https://github.com/commonality/readme-inspector/stargazers
-[github-watchers-image]: https://img.shields.io/github/watchers/commonality/readme-inspector.svg?style=social&label=Watchers
-[github-watchers-url]: https://github.com/commonality/readme-inspector/watchers
-[issues-closed-image]: https://img.shields.io/github/issues-closed/commonality/readme-inspector.svg?style=flat-square&colorB=D23240
-[issues-closed-url]: https://github.com/commonality/readme-inspector/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed
-[issues-open-breaking-change-image]: https://img.shields.io/github/issues/commonality/readme-inspector/type%3A%20breaking%20change.svg?style=flat-square&colorB=b60205
-[issues-open-breaking-change-url]: https://github.com/commonality/readme-inspector/labels/type%3A%20breaking%20change
-[issues-open-defect-image]: https://img.shields.io/github/issues/commonality/readme-inspector/type:%20defect.svg?style=flat-square&colorB=e99695
-[issues-open-defect-url]: https://github.com/commonality/readme-inspector/labels/type%3A%20defect
-[issues-open-feature-image]: https://img.shields.io/github/issues/commonality/readme-inspector/type:%20feature.svg?style=flat-square&colorB=0052cc
-[issues-open-feature-url]: https://github.com/commonality/readme-inspector/labels/type%3A%20feature
-[issues-open-image]: https://img.shields.io/github/issues/commonality/readme-inspector.svg?style=flat-square&colorB=249D3D
-[issues-open-url]: https://github.com/commonality/readme-inspector/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc
-[language-count-image]: https://img.shields.io/github/languages/count/commonality/readme-inspector.svg?style=flat-square
-[language-top-image]: https://img.shields.io/github/languages/top/commonality/readme-inspector.svg?style=flat-square
-[language-top-url]: https://github.com/commonality/readme-inspector/search?l=javascript
-[maintenance-image]: https://img.shields.io/maintenance/readme-inspector/2018.svg?style=flat-square
-[maintenance-image]: https://img.shields.io/maintenance/readme-inspector/2018.svg?style=flat-square
-[npm-downloads-month]: https://img.shields.io/npm/dm/readme-inspector.svg?style=social
-[npm-downloads-year]: https://img.shields.io/npm/dy/readme-inspector.svg?style=social
-[pull-requests-closed-image]: https://img.shields.io/github/issues-pr-closed/commonality/readme-inspector.svg?style=flat-square&colorB=643AB9
-[pull-requests-closed-url]: https://github.com/commonality/readme-inspector/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed
-[pull-requests-open-image]: https://img.shields.io/github/issues-pr/commonality/readme-inspector.svg?style=flat-square&colorB=249D3D
-[pull-requests-open-url]: https://github.com/commonality/readme-inspector/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
-[release-date-image]: https://img.shields.io/github/release-date/commonality/readme-inspector.svg?style=flat-square
-[releases-url]: https://github.com/commonality/readme-inspector/releases
-[repo-size-bytes-image]: https://img.shields.io/github/repo-size/commonality/readme-inspector.svg?style=flat-square
-[used-by-image]: https://img.shields.io/sourcegraph/rrc/github.com/commonality/readme-inspector.svg?style=social
-[used-by-url]: https://www.npmjs.com/browse/depended/readme-inspector
+  > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
+  > <strong>Warning</strong>: These procedures will permanently remove files from the repository on your computer and
+  > <GitHub. If the file is important, make a local backup copy in a directory outside of the repository.
 
-<!-- 🔗 sonar quality badges 🔗 -->
+#### 5.2.1. Automated removal
 
-[coveralls-img]: https://coveralls.io/repos/github/commonality/readme-inspector/badge.svg
-[coveralls-url]: https://coveralls.io/github/commonality/readme-inspector
-[sonar-code-smells-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=code_smells
-[sonar-code-smells-url]: https://sonarcloud.io/component_measures/metric/code_smells/list?id=readme-inspector&metric=code_smells
-[sonar-cognitive-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=cognitive_complexity
-[sonar-cognitive-url]: https://sonarcloud.io/component_measures/metric/cognitive_complexity/list?id=readme-inspector&metric=cognitive_complexity
-[sonar-complexity-class-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=class_complexity
-[sonar-complexity-class-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=class_complexity
-[sonar-complexity-file-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=file_complexity
-[sonar-complexity-file-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=file_complexity
-[sonar-complexity-function-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=function_complexity
-[sonar-complexity-function-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=function_complexity
-[sonar-complexity-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=complexity
-[sonar-complexity-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=complexity
-[sonar-coverage-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=coverage
-[sonar-coverage-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=coverage
-[sonar-duplications-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=duplicated_lines_density
-[sonar-duplications-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=duplicated_lines_density
-[sonar-gate-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=alert_status
-[sonar-gate-url]: https://sonarcloud.io/dashboard?id=readme-inspector
-[sonar-issues-img]: https://sonarcloud.io/api/badges/measure?key=readme-inspector&metric=blocker_violations
-[sonar-issues-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=violations
-[sonar-maintainability-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=sqale_rating
-[sonar-maintainability-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=new_maintainability_rating
-[sonar-ncloc-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=ncloc
-[sonar-ncloc-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=ncloc
-[sonar-reliability-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=reliability_rating
-[sonar-reliability-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=Reliability
-[sonar-security-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=security_rating
-[sonar-security-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=vulnerabilities
-[sonar-tech-debt-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=sqale_index
-[sonar-tech-debt-url]: https://sonarcloud.io/component_measures/metric/sqale_index/list?id=readme-inspector&metric=sqale_index
-[sonar-vulnerabilities-img]: https://sonarcloud.io/api/project_badges/measure?project=readme-inspector&metric=vulnerabilities
-[sonar-vulnerabilities-url]: https://sonarcloud.io/component_measures?id=readme-inspector&metric=vulnerabilities
+* [`dxa4481/truffleHog`](https://github.com/dxa4481/truffleHog)
 
-<!-- 🔗 octicon images 🔗 -->
+  > Searches through git repositories for high entropy strings and secrets, digging deep into commit history
+
+## 6. Best practices by programming language
+
+> Boilerplates, examples, and project scaffolding tools to start your product development and delivery like a <samp>l33t hax0r</samp>.
+
+### 6.1. Node.js
+
+* [Node.js best practices ![link-external][octicon-link-external]](https://github.com/i0natan/nodebestpractices/#readme)
+
+### 6.2. Python
+
+1. [`kennethreitz/python-guide` ![link-external][octicon-link-external]](https://github.com/kennethreitz/python-guide)
+
+   > Python best practices guidebook, written for Humans.
+   >
+   > ![github-stars](https://img.shields.io/github/stars/kennethreitz/python-guide.svg?style=social&label=Stars)
+
+1. [`heroku/heroku-django-template` ![link-external][octicon-link-external]](https://github.com/heroku/heroku-django-template)
+
+   > A Django 2.0 base template featuring all recommended best practices for deployment on Heroku and local development.
+   >
+   > ![github-stars](https://img.shields.io/github/stars/heroku/heroku-django-template.svg?style=social&label=Stars)
+
+1. [`seanfisk/python-project-template` ![link-external][octicon-link-external]](https://github.com/seanfisk/python-project-template)
+
+   > A template Python project with a focus on best practices.
+   >
+   > ![github-stars](https://img.shields.io/github/stars/seanfisk/python-project-template.svg?style=social&label=Stars)
+
+1. [`generator-python-lib` ![link-external][octicon-link-external]](https://gitlab.com/hyper-expanse/generator-python-lib#readme)
+
+   > `generator-python-lib` scaffolds a basic [Python 3 ![link-external][octicon-link-external]](https://www.python.org/download/releases/3.0/) library, including build and test support, and example source files, using your responses to a series of command line prompts.
+
+   _Features:_
+
+   > * Bootstrap Python 3 compatible library.
+   > * Bootstrap support for writing tests using Python's built-in [unittest ![link-external][octicon-link-external]](https://docs.python.org/3/library/unittest.html) framework.
+   > * Bootstrap [Tox ![link-external][octicon-link-external]](https://tox.readthedocs.org/en/latest/index.html) configuration file [tox.ini ![link-external][octicon-link-external]](https://tox.readthedocs.org/en/latest/config.html) to support executing tests against multiple Python interpretors.
+   > * Bootstrap [Pylint ![link-external][octicon-link-external]](https://www.pylint.org/) configuration file `.pylintrc` for checking code quality.
+   > * Bootstrap Git configuration files, [.gitattributes ![link-external][octicon-link-external]](https://www.kernel.org/pub/software/scm/git/docs/gitattributes.html) and [.gitignore ![link-external][octicon-link-external]](https://www.kernel.org/pub/software/scm/git/docs/gitignore.html).
+   > * Bootstrap CONTRIBUTING.md file.
+   > * Bootstrap [README.md ![link-external][octicon-link-external]](https://en.wikipedia.org/wiki/README) file.
+   > * Bootstrap [Coverage.py ![link-external][octicon-link-external]](http://coverage.readthedocs.io/en/latest/) for code coverage support.
+
+[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
+[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
+[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
+[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
+[mozilla-science-lab-resources-url]: https://science.mozilla.org/resources
+[mozilla-working-open-url]: http://mozillascience.github.io/open-science-leadership-workshop/index.html
+[supported-query-parameters-url]: https://help.github.com/articles/about-automation-for-issues-and-pull-requests-with-query-parameters/#supported-query-parameters
+
+<!-- ⛔️ Octicon img references ⛔️  -->
 
 [octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
 [octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg

@@ -5,13 +5,19 @@
 ## Table of contents
 
 <!-- toc -->
-  - [Product status](#product-status)
-  - [Project dashboard](#project-dashboard)
-  - [Code quality summary](#code-quality-summary)
-  - [Status checks](#status-checks)
+  - [Table of contents](#table-of-contents)
+  - [1. <samp>README.md</samp>](#1-sampreadmemd-samp)
+    - [1.1. Product status](#11-product-status)
+    - [1.2. RunKit playground notebooks](#12-runkit-playground-notebooks)
+  - [2. Project dashboard](#2-project-dashboard)
+  - [3. Code quality](#3-code-quality)
+    - [3.1. Pull request quality summaries](#31-pull-request-quality-summaries)
+    - [3.2. Status checks](#32-status-checks)
 <!-- tocend -->
 
-## Product status
+## 1. <samp>README.md</samp>
+
+### 1.1. Product status
 
 Every repository's README.md provides real-time, core product status badges that declare
 
@@ -26,7 +32,7 @@ Every repository's README.md provides real-time, core product status badges that
 1. NPMS score
 1. Downloads per month
 
-<h1>readme-inspector</h1> 
+---
 
 [![NPM version][npm-image]][npm-url] [![GitHub release][github-release-image]][github-release-url]
 
@@ -46,7 +52,15 @@ Every repository's README.md provides real-time, core product status badges that
 [![NPMS score][npms-image]][npms-url]
 [![NPM downloads per month][npm-downloads-month]][npm-url]
 
-## Project dashboard
+---
+
+### 1.2. RunKit playground notebooks
+
+> [![runkit-logo][runkit-img]][runkit-url]
+
+Once our Node.js-based products are available on NPM, we [link to interactive RunKit Notebooks](https://runkit.com/gregswindle/5acc09bde794d70011a136e5) so you can try before you rely.
+
+## 2. Project dashboard
 
 > <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> Guage community activity and engagement, as well as overall health, on our [`/docs/project/README.md`](https://github.com/commonality/readme-inspector/tree/master/docs/project/#readme) page.
 
@@ -57,7 +71,9 @@ Every repository's README.md provides real-time, core product status badges that
 | Pull requests and merges                | [![prs-open][octicon-git-pull-request] ![pull-requests-open][pull-requests-open-image]][pull-requests-open-url]<br>[![git-merge][octicon-git-merge] ![pull-requests-closed][pull-requests-closed-image]][pull-requests-closed-url]                                                                                                                                                                                                                                                                                                 |
 | Product releases, maintenance, and size | [![last-release-date][release-date-image]][releases-url]<br>![maintenance][maintenance-image]<br>![code-size-in-bytes][code-size-bytes-image]<br>![repository-size][repo-size-bytes-image]<br>                                                                                                                                                                                                                                                                                                                                     |
 
-## Code quality summary
+## 3. Code quality
+
+### 3.1. Pull request quality summaries
 
 > <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Our [`PULL_REQUEST_TEMPLATE.md`](https://github.com/commonality/readme-inspector/blob/master/.github/PULL_REQUEST_TEMPLATE.md) provides SonarCloud badges to help engineers quickly assess any major code smells or technical debt.
 
@@ -72,7 +88,7 @@ Every repository's README.md provides real-time, core product status badges that
 | **Security**        | [![Security][sonar-security-img]][sonar-security-url]<br>[![Vulnerabilities][sonar-vulnerabilities-img]][sonar-vulnerabilities-url]                                                                                                                                                                                                                                                                      |
 | **Test coverage**   | [![Coverage Status][sonar-coverage-img]][sonar-coverage-url]<br>[![Coveralls coverage][coveralls-img]][coveralls-url]                                                                                                                                                                                                                                                                                    |
 
-## Status checks
+### 3.2. Status checks
 
 > <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Finally, we require multiple passing status checks with every push to a pull request.
 
@@ -82,6 +98,8 @@ Every repository's README.md provides real-time, core product status badges that
 
 [org-url]: https://github.com/commonality
 [repo-url]: https://github.com/commonality/readme-inspector/#readme
+[runkit-img]: img-runkit-logo.png
+[runkit-url]: https://runkit.com/gregswindle/5acc09bde794d70011a136e5
 
 <!-- 🔗 ci services 🔗 -->
 

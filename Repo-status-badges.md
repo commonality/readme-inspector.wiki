@@ -5,14 +5,14 @@
 ## Table of contents
 
 <!-- toc -->
-  - [Table of contents](#table-of-contents)
   - [1. <samp>README.md</samp>](#1-sampreadmemd-samp)
     - [1.1. Product status](#11-product-status)
     - [1.2. RunKit playground notebooks](#12-runkit-playground-notebooks)
   - [2. Project dashboard](#2-project-dashboard)
   - [3. Code quality](#3-code-quality)
     - [3.1. Pull request quality summaries](#31-pull-request-quality-summaries)
-    - [3.2. Status checks](#32-status-checks)
+    - [3.2. Source code (and commit message) conventions, quality, vulnerability, and testing tools](#32-source-code-and-commit-message-conventions-quality-vulnerability-and-testing-tools)
+    - [3.3. Automated status checks](#33-automated-status-checks)
 <!-- tocend -->
 
 ## 1. <samp>README.md</samp>
@@ -22,14 +22,14 @@
 Every repository's README.md provides real-time, core product status badges that declare
 
 1. The product's FOSS license
-1. Third-party FOSS license obligation status
-1. Security vulnerability status
-1. Production and development dependency drift status
-1. Build and test status on MacOS, Ubuntu, and Windows
-1. Test coverage percentage
-1. Code quality status
+1. Third-party FOSS license obligation status (with [FOSSA ![link-external][octicon-link-external]][fossa-url])
+1. Security vulnerability status (with the [Node Security Program ![link-external][octicon-link-external]][fossa-url] and [Snyk ![link-external][octicon-link-external]][vulnerabilities-url])
+1. Production and development dependency drift status (with [David DM ![link-external][octicon-link-external]][daviddm-url])
+1. Build and test status on MacOS, Ubuntu, and Windows (with [Travis CI ![link-external][octicon-link-external]][travis-url] and [Appveyor ![link-external][octicon-link-external]][appveyor-url])
+1. Test coverage percentage (with [Codacy ![link-external][octicon-link-external]][codacy-url])
+1. Code quality status (with [Codacy ![link-external][octicon-link-external]][codacy-url])
 1. Maintenance status
-1. NPMS score
+1. [NPMS ![link-external][octicon-link-external]][npms-url] score
 1. Downloads per month
 
 ---
@@ -88,7 +88,14 @@ Once our Node.js-based products are available on NPM, we [link to interactive Ru
 | **Security**        | [![Security][sonar-security-img]][sonar-security-url]<br>[![Vulnerabilities][sonar-vulnerabilities-img]][sonar-vulnerabilities-url]                                                                                                                                                                                                                                                                      |
 | **Test coverage**   | [![Coverage Status][sonar-coverage-img]][sonar-coverage-url]<br>[![Coveralls coverage][coveralls-img]][coveralls-url]                                                                                                                                                                                                                                                                                    |
 
-### 3.2. Status checks
+### 3.2. Source code (and commit message) conventions, quality, vulnerability, and testing tools
+
+|                                    Code Style                                    |                                 Linters                                 |                           Test frameworks                           | Git commit messages |
+| :------------------------------------------------------------------------------: | :---------------------------------------------------------------------: | :-----------------------------------------------------------------: | :-----------------: |
+|           [![JavaScript Style Guide][standardjs-logo]][standardjs-url]           |                  [![ESLint][eslint-logo]][eslint-url]                   |                 [![Jest BDD][jest-logo]][jest-url]                  | [![Conventional Commits][conventional-commits-badge-image]][conventional-commits-url] |
+| [Standard JS user guide ![link-external][octicon-link-external]][standardjs-url] | [ESlint user guide ![link-external][octicon-link-external]][eslint-url] | [Jest user guide ![link-external][octicon-link-external]][jest-url] | [Conventional Commits ![link-external][octicon-link-external]][conventional-commits-url] |
+
+### 3.3. Automated status checks
 
 > <img align="bottom" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg"> Finally, we require multiple passing status checks with every push to a pull request.
 
@@ -134,6 +141,15 @@ Once our Node.js-based products are available on NPM, we [link to interactive Ru
 [vulnerabilities-image]: https://snyk.io/test/github/commonality/readme-inspector/badge.svg?style=flat-square&targetFile=package.json
 [vulnerabilities-url]: https://snyk.io/test/github/commonality/readme-inspector?targetFile=package.json
 
+<!-- 🔗 logo references 🔗  -->
+
+[standardjs-logo]: https://cdn.rawgit.com/feross/standard/master/badge.svg
+[standardjs-url]: https://github.com/feross/standard
+[eslint-logo]: https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-eslint.png
+[eslint-url]: https://eslint.org/docs/user-guide/getting-started
+[jest-logo]: https://raw.githubusercontent.com/commonality/readme-inspector/master/.github/assets/img/logo-jest.png
+[jest-url]: https://facebook.github.io/jest/docs/en/getting-started.html
+
 <!-- 🔗 project statistics 🔗 -->
 
 [author-image]: https://img.shields.io/github/issues/detail/u/commonality/readme-inspector/1.svg?style=social
@@ -144,6 +160,8 @@ Once our Node.js-based products are available on NPM, we [link to interactive Ru
 [commit-last-url]: https://github.com/commonality/readme-inspector/graphs/commit-activity
 [contributor-count-image]: https://img.shields.io/github/contributors/commonality/readme-inspector.svg?style=social
 [contributor-count-url]: https://github.com/commonality/readme-inspector/graphs/contributors
+[conventional-commits-badge-image]: https://img.shields.io/badge/conventional%20commits-1.0.0-yellow.svg?style=flat-square
+[conventional-commits-url]: https://conventionalcommits.org/
 [github-forks-image]: https://img.shields.io/github/forks/commonality/readme-inspector.svg?style=social&label=Forks
 [github-forks-url]: https://github.com/commonality/readme-inspector/network/members
 [github-stars-image]: https://img.shields.io/github/stars/commonality/readme-inspector.svg?style=social&label=Stars

@@ -62,7 +62,7 @@ Once our Node.js-based products are available on NPM, we [link to interactive Ru
 
 ## 2. Project dashboard
 
-> <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> Guage community activity and engagement, as well as overall health, on our [`/docs/project/README.md`](https://github.com/commonality/readme-inspector/tree/master/docs/project/#readme) page.
+> <img align="bottom" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg"> We openly guage community activity and engagement on our [`/docs/project/README.md`](https://github.com/commonality/readme-inspector/tree/master/docs/project/#readme) page.
 
 | Measure                                 | Status/info                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | :-------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -89,6 +89,8 @@ Once our Node.js-based products are available on NPM, we [link to interactive Ru
 | **Test coverage**   | [![Coverage Status][sonar-coverage-img]][sonar-coverage-url]<br>[![Coveralls coverage][coveralls-img]][coveralls-url]                                                                                                                                                                                                                                                                                    |
 
 ### 3.2. Source code (and commit message) conventions, quality, vulnerability, and testing tools
+
+> We plainly reference our standards and conventions, as well as the tools we use to enforce those standards.
 
 |                                    Code Style                                    |                                 Linters                                 |                           Test frameworks                           | Git commit messages |
 | :------------------------------------------------------------------------------: | :---------------------------------------------------------------------: | :-----------------------------------------------------------------: | :-----------------: |

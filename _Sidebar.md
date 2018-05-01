@@ -7,6 +7,10 @@
 1. <a href="Git-tips">Git tips</a>
 1. [Git notes](Git-notes)
 
+### [Pre-release checklist](Pre-release-checklist)
+
+> ![tasklist][octicon-tasklist] This checklist—adapted from [`bahmutov/npm-module-checklist` ![link-external][octicon-link-external]](https://github.com/bahmutov/npm-module-checklist/blob/master/CHECKLIST.md)—provides useful tips to ensure your module is ready for production deployment and publication.
+
 ### [Repo status badges](Repo-status-badges)
 
 > ![verified][octicon-verified] Openly declare the health of your _product_, _project_, _community_, and _source code_ with these essential badges. (GitHub SaaS only.)

@@ -5,7 +5,6 @@
 
 ## Table of contents
 
-
 ## 1. ADR status labels images (svg)
 
 > Use these in your ADT Templates.
@@ -18,6 +17,18 @@
 | ADR Status    | Capability - Category  | TechRadar: Ring  |
 |:-------------:|:----------------------:|:----------------:|
 | ![ADR Status: Proposed][label-adr-proposed-img] | [Evolutionary Architecture ![External link][octicon-link-external]][tw-tech-radar-evolutionary-architecture]<hr>[Architecture Decision Records ![External link][octicon-link-external]][tw-tech-radar-adrs] | [![TechRadar: Techniques][label-techniques-img]][tw-tech-radar-techniques-url]<hr>![Adopt][label-tech-radar-techniques-adopt-img] |
+```
+
+Alternatively:
+
+| ADR Status                                                                                                               | TechRadar: Ring                                                                                                                   |
+| :----------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------: |
+| ![ADR Status: Proposed][label-adr-proposed-img]<hr>[GitLab ![link-external][octicon-link-external]][tw-radar-gitlab-url] | [![TechRadar: Tools][label-tools-img]][tw-tech-radar-tools-url]<hr>![Trial][label-tech-radar-techniques-trial-img] |
+
+```markdown
+| ADR Status                                                                                                               | TechRadar: Ring                                                                                                                   |
+| :----------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------: |
+| ![ADR Status: Proposed][label-adr-proposed-img]<hr>[GitLab ![link-external][octicon-link-external]][tw-radar-gitlab-url] | [![TechRadar: Tools][label-tools-img]][tw-tech-radar-tools-url]<hr>![Trial][label-tech-radar-techniques-trial-img] |
 ```
 
 ### 1.1. Proposed
@@ -61,6 +72,9 @@
 [label-adr-deprecated-img]: https://fakeimg.pl/160x40/b60205/FFF/?text=Deprecated&font_size=26
 [label-adr-superseded-img]: https://fakeimg.pl/160x40/e99695/000/?text=Superseded&font_size=26
 ```
+<!-- ⛔ Do not remove this comment or anything below it ⛔ -->
+
+[tw-radar-gitlab-url]: https://www.thoughtworks.com/radar/tools/gitlab
 
 <!-- ADR Status Images -->
 
